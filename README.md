@@ -1,1 +1,12 @@
 # java-journey
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0035-search-insert-position](https://github.com/dineshsaragadam2/java-journey/tree/main/0035-search-insert-position/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0035-search-insert-position](https://github.com/dineshsaragadam2/java-journey/tree/main/0035-search-insert-position/) | Easy |
+<!---LeetCode Topics End-->
