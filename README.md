@@ -40,6 +40,7 @@
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/dineshsaragadam2/java-journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0020-valid-parentheses](https://github.com/dineshsaragadam2/java-journey/tree/main/0020-valid-parentheses/) | Easy |
+| [0058-length-of-last-word](https://github.com/dineshsaragadam2/java-journey/tree/main/0058-length-of-last-word/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
