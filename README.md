@@ -41,6 +41,7 @@
 | [0013-roman-to-integer](https://github.com/dineshsaragadam2/java-journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0020-valid-parentheses](https://github.com/dineshsaragadam2/java-journey/tree/main/0020-valid-parentheses/) | Easy |
 | [0058-length-of-last-word](https://github.com/dineshsaragadam2/java-journey/tree/main/0058-length-of-last-word/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/dineshsaragadam2/java-journey/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -49,4 +50,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/dineshsaragadam2/java-journey/tree/main/0020-valid-parentheses/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/dineshsaragadam2/java-journey/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 <!---LeetCode Topics End-->
