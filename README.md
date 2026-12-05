@@ -40,6 +40,7 @@
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/dineshsaragadam2/java-journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0020-valid-parentheses](https://github.com/dineshsaragadam2/java-journey/tree/main/0020-valid-parentheses/) | Easy |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0058-length-of-last-word](https://github.com/dineshsaragadam2/java-journey/tree/main/0058-length-of-last-word/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/dineshsaragadam2/java-journey/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
@@ -53,5 +54,22 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/dineshsaragadam2/java-journey/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Z Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Knuth–Morris–Pratt Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Boyer–Moore String-Search Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
