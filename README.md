@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/dineshsaragadam2/java-journey/tree/main/0035-search-insert-position/) | Easy |
 | [0169-majority-element](https://github.com/dineshsaragadam2/java-journey/tree/main/0169-majority-element/) | Easy |
+| [0904-fruit-into-baskets](https://github.com/dineshsaragadam2/java-journey/tree/main/0904-fruit-into-baskets/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -15,6 +16,7 @@
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/dineshsaragadam2/java-journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0169-majority-element](https://github.com/dineshsaragadam2/java-journey/tree/main/0169-majority-element/) | Easy |
+| [0904-fruit-into-baskets](https://github.com/dineshsaragadam2/java-journey/tree/main/0904-fruit-into-baskets/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -72,4 +74,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0904-fruit-into-baskets](https://github.com/dineshsaragadam2/java-journey/tree/main/0904-fruit-into-baskets/) | Medium |
 <!---LeetCode Topics End-->
