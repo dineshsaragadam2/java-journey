@@ -10,6 +10,7 @@
 | [0904-fruit-into-baskets](https://github.com/dineshsaragadam2/java-journey/tree/main/0904-fruit-into-baskets/) | Medium |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/dineshsaragadam2/java-journey/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
 | [3467-transform-array-by-parity](https://github.com/dineshsaragadam2/java-journey/tree/main/3467-transform-array-by-parity/) | Easy |
+| [3731-find-missing-elements](https://github.com/dineshsaragadam2/java-journey/tree/main/3731-find-missing-elements/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -26,6 +27,7 @@
 | [0567-permutation-in-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0567-permutation-in-string/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/dineshsaragadam2/java-journey/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/dineshsaragadam2/java-journey/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [3731-find-missing-elements](https://github.com/dineshsaragadam2/java-journey/tree/main/3731-find-missing-elements/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -35,6 +37,7 @@
 | ------- | ------- |
 | [0169-majority-element](https://github.com/dineshsaragadam2/java-journey/tree/main/0169-majority-element/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/dineshsaragadam2/java-journey/tree/main/3467-transform-array-by-parity/) | Easy |
+| [3731-find-missing-elements](https://github.com/dineshsaragadam2/java-journey/tree/main/3731-find-missing-elements/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
