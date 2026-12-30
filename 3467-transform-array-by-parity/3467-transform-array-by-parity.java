@@ -1,9 +1,17 @@
 class Solution {
     public int[] transformArray(int[] nums) {
+        int count = 0;
         for(int i = 0;i< nums.length;i++){
-            nums[i] = nums[i]%2;
+            if(nums[i]%2 == 0){
+                count++;
+            }   
         }
-        Arrays.sort(nums);
+        for(int i = 0; i< count;i++){
+            nums[i] = 0;
+        }
+        for(int i = count;i<nums.length;i++){
+            nums[i] = 1;
+        }
         return nums;
     }
 }
