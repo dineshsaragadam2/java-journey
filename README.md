@@ -22,6 +22,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/dineshsaragadam2/java-journey/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/dineshsaragadam2/java-journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0169-majority-element](https://github.com/dineshsaragadam2/java-journey/tree/main/0169-majority-element/) | Easy |
+| [0383-ransom-note](https://github.com/dineshsaragadam2/java-journey/tree/main/0383-ransom-note/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/dineshsaragadam2/java-journey/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0567-permutation-in-string/) | Medium |
@@ -43,6 +44,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/dineshsaragadam2/java-journey/tree/main/0169-majority-element/) | Easy |
+| [0383-ransom-note](https://github.com/dineshsaragadam2/java-journey/tree/main/0383-ransom-note/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/dineshsaragadam2/java-journey/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/dineshsaragadam2/java-journey/tree/main/3467-transform-array-by-parity/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
@@ -61,6 +63,7 @@
 | [0020-valid-parentheses](https://github.com/dineshsaragadam2/java-journey/tree/main/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0058-length-of-last-word](https://github.com/dineshsaragadam2/java-journey/tree/main/0058-length-of-last-word/) | Easy |
+| [0383-ransom-note](https://github.com/dineshsaragadam2/java-journey/tree/main/0383-ransom-note/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/dineshsaragadam2/java-journey/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0567-permutation-in-string/) | Medium |
