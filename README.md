@@ -25,6 +25,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/dineshsaragadam2/java-journey/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0567-permutation-in-string/) | Medium |
+| [0771-jewels-and-stones](https://github.com/dineshsaragadam2/java-journey/tree/main/0771-jewels-and-stones/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/dineshsaragadam2/java-journey/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/dineshsaragadam2/java-journey/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/dineshsaragadam2/java-journey/tree/main/3731-find-missing-elements/) | Easy |
@@ -63,6 +64,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/dineshsaragadam2/java-journey/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/dineshsaragadam2/java-journey/tree/main/0567-permutation-in-string/) | Medium |
+| [0771-jewels-and-stones](https://github.com/dineshsaragadam2/java-journey/tree/main/0771-jewels-and-stones/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/dineshsaragadam2/java-journey/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/dineshsaragadam2/java-journey/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
