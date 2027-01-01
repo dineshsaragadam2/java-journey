@@ -8,6 +8,7 @@
 | [0169-majority-element](https://github.com/dineshsaragadam2/java-journey/tree/main/0169-majority-element/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/dineshsaragadam2/java-journey/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/dineshsaragadam2/java-journey/tree/main/0904-fruit-into-baskets/) | Medium |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/dineshsaragadam2/java-journey/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/dineshsaragadam2/java-journey/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
 | [3467-transform-array-by-parity](https://github.com/dineshsaragadam2/java-journey/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3731-find-missing-elements](https://github.com/dineshsaragadam2/java-journey/tree/main/3731-find-missing-elements/) | Easy |
@@ -38,6 +39,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/dineshsaragadam2/java-journey/tree/main/0169-majority-element/) | Easy |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/dineshsaragadam2/java-journey/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/dineshsaragadam2/java-journey/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3731-find-missing-elements](https://github.com/dineshsaragadam2/java-journey/tree/main/3731-find-missing-elements/) | Easy |
 ## Counting
@@ -124,4 +126,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/dineshsaragadam2/java-journey/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/dineshsaragadam2/java-journey/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
